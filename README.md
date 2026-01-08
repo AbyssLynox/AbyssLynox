@@ -1,9 +1,13 @@
-💫 About AbyssLynox
-Currently working on: Custom Minecraft server development – including Spigot/Paper plugins, lobby systems, NPC-based features, and server setups inspired by large networks (clean-room, original implementations).
+# 💫 About AbyssLynox #
+
+> Currently working on: Custom Minecraft server development – including Spigot/Paper plugins, lobby systems, NPC-based features, and server setups inspired by large networks (clean-room, original implementations).
 Looking to collaborate on: Minecraft plugin development, server performance optimization, gameplay systems (lobbies, SkyBlock-style mechanics), and Java-based backend tools for game servers.
-Looking for help with: Advanced Java architecture for large-scale plugins, dependency management (Maven/Gradle), and best practices for building legally original replacements for existing server systems.
-Currently learning: Advanced Java, Minecraft server internals (Spigot/Paper/BungeeCord), plugin refactoring, reverse-engineering concepts (analysis only), clean-room software design.
-Ask me about: Minecraft server setup, plugin configuration, NPC systems, version compatibility (1.8.x–latest), Java plugin errors, and server-side optimization.
+
+> Looking for help with: Advanced Java architecture for large-scale plugins, dependency management (Maven/Gradle), and best practices for building legally original replacements for existing server systems.
+
+> Currently learning: Advanced Java, Minecraft server internals (Spigot/Paper/BungeeCord), plugin refactoring, reverse-engineering concepts (analysis only), clean-room software design.
+
+> Ask me about: Minecraft server setup, plugin configuration, NPC systems, version compatibility (1.8.x–latest), Java plugin errors, and server-side optimization.
 
 
 ## 🌐 Socials:
